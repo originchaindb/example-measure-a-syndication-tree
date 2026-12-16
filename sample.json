@@ -1,0 +1,22 @@
+[
+  {
+    "id": "Host",
+    "parent": null
+  },
+  {
+    "id": "Local",
+    "parent": "Host"
+  },
+  {
+    "id": "Global",
+    "parent": "Host"
+  },
+  {
+    "id": "Campus",
+    "parent": "Local"
+  },
+  {
+    "id": "Arts",
+    "parent": "Local"
+  }
+]

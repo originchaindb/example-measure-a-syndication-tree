@@ -1,0 +1,17 @@
+[
+  [
+    {
+      "direct": 2
+    }
+  ],
+  [
+    {
+      "a.id": "Arts",
+      "b.id": "Local"
+    },
+    {
+      "a.id": "Campus",
+      "b.id": "Local"
+    }
+  ]
+]
