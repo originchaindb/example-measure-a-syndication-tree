@@ -1,6 +1,6 @@
 # Measure a syndication tree
 
-**Podcast distribution** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3409) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#measure-a-syndication-tree)
+**Podcast distribution** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3409)
 
 **How far did the episode travel?** A podcast host sends an episode to two feeds. Those feeds can publish it again. Counting just the first handoffs misses part of the audience network.
 
